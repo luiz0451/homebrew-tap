@@ -1,28 +1,28 @@
 class Songbird < Formula
   desc "Hands-on practice for AWS certifications, in the terminal"
   homepage "https://github.com/luiz0451/songbird"
-  version "0.1.0"
+  version "0.2.1"
   license "GPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/luiz0451/songbird/releases/download/v0.1.0/songbird-darwin-arm64.tar.gz"
-      sha256 "5510fb3281db68ed0f724e1b8d05aa3033412abcd3a117bfaf7612ed1358be5c"
+      url "https://github.com/luiz0451/songbird/releases/download/v0.2.1/songbird-darwin-arm64.tar.gz"
+      sha256 "757009f3b43674a24bce0b476cb1ec325c2bfb5f5148dd771989d66757ff42e0"
     end
     on_intel do
-      url "https://github.com/luiz0451/songbird/releases/download/v0.1.0/songbird-darwin-x64.tar.gz"
-      sha256 "c5a1ccd1ca15aa1698c1b2595e323e5012ef8345c1e3298f997c7dc6608d4d97"
+      url "https://github.com/luiz0451/songbird/releases/download/v0.2.1/songbird-darwin-x64.tar.gz"
+      sha256 "403aa6a28b6e6abe7711d3e582d86e267459271db4d730460bd583b8d7413948"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/luiz0451/songbird/releases/download/v0.1.0/songbird-linux-arm64.tar.gz"
-      sha256 "8443b4ade9a5f450d3fdd45e1ecc0ca48f1df1eca68e7ec6fead04bd66731a91"
+      url "https://github.com/luiz0451/songbird/releases/download/v0.2.1/songbird-linux-arm64.tar.gz"
+      sha256 "58ed434ba140619bbb23ce3dbba4befac1a8e0742f6de9f0947f5b1349ea0927"
     end
     on_intel do
-      url "https://github.com/luiz0451/songbird/releases/download/v0.1.0/songbird-linux-x64.tar.gz"
-      sha256 "18dbc09bab4173333149607a8132e9c87bccda2a6296f777e7e9d1431ad3120c"
+      url "https://github.com/luiz0451/songbird/releases/download/v0.2.1/songbird-linux-x64.tar.gz"
+      sha256 "787dfd343197bc1cc15366a65628eb153d1f9afb6d1b8b9000ea90f1e8124cd6"
     end
   end
 
